@@ -1,7 +1,7 @@
 <div align="center">
 
 # jcode-fusion
-
+  
 **A Rust terminal coding agent with multi-provider OAuth login, forked from [`jcode`](https://github.com/1jehuang/jcode) and extended with orchestration, safety, swarm, and memory features ported from OpenAI's [Codex Harness](https://github.com/openai/codex) and xAI's [Grok Build](https://github.com/xai-org/grok-build).**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
